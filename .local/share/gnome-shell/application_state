@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.TextEditor.desktop" score="2" last-seen="1768165020"/>
+    <application id="org.gnome.Terminal.desktop" score="1208" last-seen="1768172722"/>
+    <application id="org.gnome.Terminal.Preferences.desktop" score="2" last-seen="1768164204"/>
+    <application id="firefox-esr.desktop" score="0" last-seen="1768165158"/>
+  </context>
+</application-state>

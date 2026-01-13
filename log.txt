@@ -1,0 +1,1023 @@
+Jan 11 19:36:57 vbox systemd[1518]: Queued start job for default target default.target.
+Jan 11 19:36:57 vbox systemd[1518]: Created slice app.slice - User Application Slice.
+Jan 11 19:36:57 vbox systemd[1518]: Created slice session.slice - User Core Session Slice.
+Jan 11 19:36:57 vbox systemd[1518]: Reached target paths.target - Paths.
+Jan 11 19:36:57 vbox systemd[1518]: Reached target timers.target - Timers.
+Jan 11 19:36:57 vbox systemd[1518]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Jan 11 19:36:57 vbox systemd[1518]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+Jan 11 19:36:57 vbox systemd[1518]: Starting gcr-ssh-agent.socket - GCR ssh-agent wrapper...
+Jan 11 19:36:57 vbox systemd[1518]: Listening on gnome-keyring-daemon.socket - GNOME Keyring daemon.
+Jan 11 19:36:57 vbox systemd[1518]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Jan 11 19:36:57 vbox systemd[1518]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Jan 11 19:36:57 vbox systemd[1518]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Jan 11 19:36:57 vbox systemd[1518]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Jan 11 19:36:57 vbox systemd[1518]: Listening on keyboxd.socket - GnuPG public key management service.
+Jan 11 19:36:57 vbox systemd[1518]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+Jan 11 19:36:57 vbox systemd[1518]: Listening on pipewire.socket - PipeWire Multimedia System Sockets.
+Jan 11 19:36:57 vbox systemd[1518]: Listening on pk-debconf-helper.socket - debconf communication socket.
+Jan 11 19:36:57 vbox systemd[1518]: Listening on speech-dispatcher.socket - Speech Dispatcher Socket.
+Jan 11 19:36:57 vbox systemd[1518]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Jan 11 19:36:58 vbox systemd[1518]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Jan 11 19:36:58 vbox systemd[1518]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Jan 11 19:36:58 vbox systemd[1518]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Jan 11 19:36:58 vbox systemd[1518]: Listening on gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+Jan 11 19:36:58 vbox systemd[1518]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Jan 11 19:36:58 vbox systemd[1518]: Reached target sockets.target - Sockets.
+Jan 11 19:36:58 vbox systemd[1518]: Reached target basic.target - Basic System.
+Jan 11 19:36:58 vbox systemd[1518]: Starting dbus.service - D-Bus User Message Bus...
+Jan 11 19:36:58 vbox systemd[1518]: Started pipewire.service - PipeWire Multimedia Service.
+Jan 11 19:36:58 vbox systemd[1518]: Started filter-chain.service - PipeWire filter chain daemon.
+Jan 11 19:36:58 vbox systemd[1518]: Started wireplumber.service - Multimedia Service Session Manager.
+Jan 11 19:36:58 vbox systemd[1518]: Started pipewire-pulse.service - PipeWire PulseAudio.
+Jan 11 19:36:58 vbox systemd[1518]: Started gnome-keyring-daemon.service - GNOME Keyring daemon.
+Jan 11 19:36:58 vbox systemd[1518]: Started dbus.service - D-Bus User Message Bus.
+Jan 11 19:36:58 vbox systemd[1518]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Jan 11 19:36:58 vbox systemd[1518]: Reached target default.target - Main User Target.
+Jan 11 19:36:58 vbox systemd[1518]: Startup finished in 728ms.
+Jan 11 19:36:58 vbox gnome-keyring-daemon[1557]: GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 19:36:58 vbox wireplumber[1552]: wp-internal-comp-loader: Loading profile 'main'
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 19:36:58 vbox wireplumber[1552]: [0:01:21.193016027] [1552]  INFO Camera camera_manager.cpp:327 libcamera v0.4.0
+Jan 11 19:36:58 vbox wireplumber[1552]: spa.bluez5: BlueZ system service is not available
+Jan 11 19:36:59 vbox systemd[1518]: Created slice app-gnome\x2dsession\x2dmanager.slice - Slice /app/gnome-session-manager.
+Jan 11 19:36:59 vbox systemd[1518]: Created slice background.slice - User Background Tasks Slice.
+Jan 11 19:36:59 vbox systemd[1518]: Reached target gnome-session-wayland.target - GNOME Wayland Session.
+Jan 11 19:36:59 vbox systemd[1518]: Reached target org.gnome.Shell.target - GNOME Shell.
+Jan 11 19:36:59 vbox systemd[1518]: Started gcr-ssh-agent.service - GCR ssh-agent wrapper.
+Jan 11 19:36:59 vbox systemd[1518]: Starting gnome-session-monitor.service - Monitor Session leader for GNOME Session...
+Jan 11 19:36:59 vbox systemd[1518]: Started ssh-agent.service - OpenSSH Agent.
+Jan 11 19:36:59 vbox systemd[1518]: Starting user-session-migration.service - User Session Migration...
+Jan 11 19:36:59 vbox systemd[1518]: Starting xdg-desktop-portal-rewrite-launchers.service - Rewrite dynamic launcher portal entries...
+Jan 11 19:36:59 vbox systemd[1518]: Started gnome-session-monitor.service - Monitor Session leader for GNOME Session.
+Jan 11 19:36:59 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Daemon' unit='gvfs-daemon.service' requested by ':1.16' (uid=1000 pid=1649 comm="/usr/libexec/xdg-desktop-portal-rewrite-launchers")
+Jan 11 19:36:59 vbox systemd[1518]: Starting gvfs-daemon.service - Virtual filesystem service...
+Jan 11 19:36:59 vbox user-session-migration[1648]: Exited with an error
+Jan 11 19:36:59 vbox user-session-migration[1648]: stdout:
+Jan 11 19:36:59 vbox user-session-migration[1648]: stderr: rm: cannot remove '.config/autostart/ignore-lid-switch-tweak.desktop': No such file or directory
+Jan 11 19:36:59 vbox systemd[1518]: Finished user-session-migration.service - User Session Migration.
+Jan 11 19:36:59 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+Jan 11 19:36:59 vbox systemd[1518]: Started gvfs-daemon.service - Virtual filesystem service.
+Jan 11 19:36:59 vbox systemd[1518]: Finished xdg-desktop-portal-rewrite-launchers.service - Rewrite dynamic launcher portal entries.
+Jan 11 19:36:59 vbox systemd[1518]: Reached target graphical-session-pre.target - Session services which should run early before the graphical session is brought up.
+Jan 11 19:36:59 vbox systemd[1518]: Reached target gnome-session-pre.target - Tasks to be run before GNOME Session starts.
+Jan 11 19:36:59 vbox systemd[1518]: Starting gnome-session-manager@gnome.service - GNOME Session Manager (session: gnome)...
+Jan 11 19:36:59 vbox gnome-keyring-daemon[1694]: discover_other_daemon: 1
+Jan 11 19:36:59 vbox gnome-keyring-ssh.desktop[1694]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 19:36:59 vbox gnome-keyring-ssh.desktop[1694]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 19:36:59 vbox gnome-keyring-daemon[1557]: The Secret Service was already initialized
+Jan 11 19:36:59 vbox gnome-keyring-d[1557]: The Secret Service was already initialized
+Jan 11 19:36:59 vbox gnome-keyring-pkcs11.desktop[1698]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 19:36:59 vbox gnome-keyring-pkcs11.desktop[1698]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 19:36:59 vbox gnome-keyring-daemon[1557]: The PKCS#11 component was already initialized
+Jan 11 19:36:59 vbox gnome-keyring-d[1557]: The PKCS#11 component was already initialized
+Jan 11 19:36:59 vbox gnome-keyring-daemon[1698]: discover_other_daemon: 1
+Jan 11 19:36:59 vbox gnome-keyring-daemon[1696]: discover_other_daemon: 1
+Jan 11 19:36:59 vbox gnome-keyring-secrets.desktop[1696]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 19:36:59 vbox gnome-keyring-secrets.desktop[1696]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dsecrets-1683.scope: Couldn't move process 1683 to requested cgroup '/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-gnome\x2dkeyring\x2dsecrets-1683.scope': No such process
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dsecrets-1683.scope: Failed to add PIDs to scope's control group: No such process
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dsecrets-1683.scope: Failed with result 'resources'.
+Jan 11 19:36:59 vbox systemd[1518]: Failed to start app-gnome-gnome\x2dkeyring\x2dsecrets-1683.scope - Application launched by gnome-session-binary.
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dssh-1684.scope: PID 1684 vanished before we could move it to target cgroup '/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-gnome\x2dkeyring\x2dssh-1684.scope', skipping: No such process
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dssh-1684.scope: No PIDs left to attach to the scope's control group, refusing.
+Jan 11 19:36:59 vbox systemd[1518]: app-gnome-gnome\x2dkeyring\x2dssh-1684.scope: Failed with result 'resources'.
+Jan 11 19:36:59 vbox systemd[1518]: Failed to start app-gnome-gnome\x2dkeyring\x2dssh-1684.scope - Application launched by gnome-session-binary.
+Jan 11 19:36:59 vbox systemd[1518]: Started gnome-session-manager@gnome.service - GNOME Session Manager (session: gnome).
+Jan 11 19:36:59 vbox systemd[1518]: Reached target gnome-session-manager.target - GNOME Session Manager is ready.
+Jan 11 19:36:59 vbox gnome-session[1667]: gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1692: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:36:59 vbox gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1692: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:36:59 vbox systemd[1518]: Starting org.gnome.Shell@wayland.service - GNOME Shell on Wayland...
+Jan 11 19:36:59 vbox systemd[1518]: org.gnome.Shell@x11.service - GNOME Shell on X11 was skipped because of an unmet condition check (ConditionEnvironment=XDG_SESSION_TYPE=x11).
+Jan 11 19:36:59 vbox gnome-session[1667]: gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1700: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:36:59 vbox gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1700: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:36:59 vbox systemd[1518]: Started app-gnome-at\x2dspi\x2ddbus\x2dbus-1703.scope - Application launched by gnome-session-binary.
+Jan 11 19:36:59 vbox gnome-shell[1707]: Running GNOME Shell (using mutter 48.7) as a Wayland display server
+Jan 11 19:36:59 vbox gnome-shell[1707]: Enabling experimental feature 'scale-monitor-framebuffer'
+Jan 11 19:36:59 vbox gnome-shell[1707]: Enabling experimental feature 'xwayland-native-scaling'
+Jan 11 19:36:59 vbox gnome-shell[1707]: Thread 'KMS thread' will be using high priority scheduling
+Jan 11 19:36:59 vbox gnome-shell[1707]: VMware: No 3D enabled (0, Success).
+Jan 11 19:36:59 vbox gnome-shell[1707]: VMware: No 3D enabled (0, Success).
+Jan 11 19:36:59 vbox gnome-shell[1707]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 19:36:59 vbox gnome-shell[1707]: VMware: No 3D enabled (0, Success).
+Jan 11 19:36:59 vbox gnome-shell[1707]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 19:36:59 vbox gnome-shell[1707]: VMware: No 3D enabled (0, Success).
+Jan 11 19:36:59 vbox gnome-shell[1707]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 19:36:59 vbox gnome-shell[1707]: Added device '/dev/dri/card0' (vmwgfx) using atomic mode setting.
+Jan 11 19:36:59 vbox gnome-shell[1707]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+Jan 11 19:36:59 vbox gnome-shell[1707]: Created gbm renderer for '/dev/dri/card0'
+Jan 11 19:36:59 vbox gnome-shell[1707]: Boot VGA GPU /dev/dri/card0 selected as primary
+Jan 11 19:37:00 vbox gnome-shell[1707]: Using public X11 display :0, (using :1 for managed services)
+Jan 11 19:37:00 vbox gnome-shell[1707]: Using Wayland display name 'wayland-0'
+Jan 11 19:37:00 vbox at-spi-dbus-bus.desktop[1716]: dbus-daemon[1716]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:00 vbox at-spi-dbus-bus.desktop[1716]: dbus-daemon[1716]: Successfully activated service 'org.a11y.atspi.Registry'
+Jan 11 19:37:00 vbox at-spi-dbus-bus.desktop[1737]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+Jan 11 19:37:01 vbox gnome-shell[1707]: Unset XDG_SESSION_ID, getCurrentSessionProxy() called outside a user session. Asking logind directly.
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:01 vbox systemd[1518]: Starting xdg-permission-store.service - sandboxed app permission store...
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+Jan 11 19:37:01 vbox systemd[1518]: Started xdg-permission-store.service - sandboxed app permission store.
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.37' (uid=1000 pid=1753 comm="/usr/libexec/gnome-shell-calendar-server")
+Jan 11 19:37:01 vbox systemd[1518]: Starting evolution-source-registry.service - Evolution source registry...
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='ca.desrt.dconf' unit='dconf.service' requested by ':1.38' (uid=1000 pid=1764 comm="/usr/libexec/evolution-source-registry")
+Jan 11 19:37:01 vbox systemd[1518]: Starting dconf.service - User preferences database...
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+Jan 11 19:37:01 vbox systemd[1518]: Started dconf.service - User preferences database.
+Jan 11 19:37:01 vbox gnome-shell[1707]: Registering session with GDM
+Jan 11 19:37:01 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:02 vbox systemd[1518]: Started org.gnome.Shell@wayland.service - GNOME Shell on Wayland.
+Jan 11 19:37:02 vbox systemd[1518]: Reached target gnome-session-initialized.target - GNOME Session is initialized.
+Jan 11 19:37:02 vbox systemd[1518]: gnome-session-x11-services.target - GNOME session X11 services is inactive.
+Jan 11 19:37:02 vbox systemd[1518]: Dependency failed for org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+Jan 11 19:37:02 vbox systemd[1518]: org.gnome.SettingsDaemon.XSettings.service: Job org.gnome.SettingsDaemon.XSettings.service/start failed with result 'dependency'.
+Jan 11 19:37:02 vbox systemd[1518]: gnome-session-x11-services-ready.target: Job gnome-session-x11-services-ready.target/verify-active failed with result 'dependency'.
+Jan 11 19:37:02 vbox systemd[1518]: Reached target gnome-session@gnome.target - GNOME Session (session: gnome).
+Jan 11 19:37:02 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.XSettings.target - GNOME XSettings target.
+Jan 11 19:37:02 vbox systemd[1518]: Starting gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.A11ySettings.service - GNOME accessibility service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Color.service - GNOME color management service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Datetime.service - GNOME date & time service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Housekeeping.service - GNOME maintenance of expirable data service...
+Jan 11 19:37:02 vbox gnome-shell[1707]: Will monitor session 2
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Keyboard.service - GNOME keyboard configuration service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.MediaKeys.service - GNOME keyboard shortcuts service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Power.service - GNOME power management service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.PrintNotifications.service - GNOME printer notifications service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Rfkill.service - GNOME RFKill support service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.ScreensaverProxy.service - GNOME FreeDesktop screensaver service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Sharing.service - GNOME file sharing service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Smartcard.service - GNOME smartcard service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Sound.service - GNOME sound sample caching service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.UsbProtection.service - GNOME USB protection service...
+Jan 11 19:37:02 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.Wacom.service - GNOME Wacom tablet support service...
+Jan 11 19:37:02 vbox gnome-session-binary[1667]: Entering running state
+Jan 11 19:37:02 vbox gnome-session[1667]: gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1855: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:37:02 vbox gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1855: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:37:02 vbox systemd[1518]: Finished gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager.
+Jan 11 19:37:02 vbox at-spi2-registr[1737]: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+Jan 11 19:37:02 vbox at-spi2-registr[1737]: Unable to register client with session manager
+Jan 11 19:37:02 vbox gnome-session[1667]: gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1873: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:37:02 vbox gnome-session-binary[1667]: GnomeDesktop-WARNING: Could not create transient scope for PID 1873: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 19:37:02 vbox systemd[1518]: Started app-gnome-im\x2dlaunch-1879.scope - Application launched by gnome-session-binary.
+Jan 11 19:37:02 vbox systemd[1518]: Started app-gnome-org.gnome.Evolution\x2dalarm\x2dnotify-1863.scope - Application launched by gnome-session-binary.
+Jan 11 19:37:02 vbox systemd[1518]: Started app-gnome-org.gnome.SettingsDaemon.DiskUtilityNotify-1869.scope - Application launched by gnome-session-binary.
+Jan 11 19:37:02 vbox systemd[1518]: Started app-gnome-org.gnome.Software-1885.scope - Application launched by gnome-session-binary.
+Jan 11 19:37:02 vbox systemd[1518]: Started app-gnome-vboxclient-1858.scope - Application launched by gnome-session-binary.
+Jan 11 19:37:02 vbox systemd[1518]: Started org.gnome.SettingsDaemon.A11ySettings.service - GNOME accessibility service.
+Jan 11 19:37:02 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.A11ySettings.target - GNOME accessibility target.
+Jan 11 19:37:02 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Rfkill.service - GNOME RFKill support service.
+Jan 11 19:37:02 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Rfkill.target - GNOME RFKill support target.
+Jan 11 19:37:02 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Housekeeping.service - GNOME maintenance of expirable data service.
+Jan 11 19:37:02 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Housekeeping.target - GNOME maintenance of expirable data target.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Smartcard.service - GNOME smartcard service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Smartcard.target - GNOME smartcard target.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.ScreensaverProxy.service - GNOME FreeDesktop screensaver service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.ScreensaverProxy.target - GNOME FreeDesktop screensaver target.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.UsbProtection.service - GNOME USB protection service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.UsbProtection.target - GNOME USB protection target.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.38' (uid=1000 pid=1764 comm="/usr/libexec/evolution-source-registry")
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.ScreenSaver' requested by ':1.49' (uid=1000 pid=1874 comm="/usr/libexec/gsd-usb-protection")
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Datetime.service - GNOME date & time service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Datetime.target - GNOME date & time target.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Sound.service - GNOME sound sample caching service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Sound.target - GNOME sound sample caching target.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+Jan 11 19:37:03 vbox systemd[1518]: Started evolution-source-registry.service - Evolution source registry.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.PrintNotifications.service - GNOME printer notifications service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.PrintNotifications.target - GNOME printer notifications target.
+Jan 11 19:37:03 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Sharing.service - GNOME file sharing service.
+Jan 11 19:37:03 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Sharing.target - GNOME file sharing target.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.60' (uid=1000 pid=1825 comm="/usr/bin/ibus-daemon --panel disable")
+Jan 11 19:37:03 vbox systemd[1518]: Started org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+Jan 11 19:37:03 vbox goa-daemon[1986]: goa-daemon version 3.54.5 starting
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.66' (uid=1000 pid=1986 comm="/usr/libexec/goa-daemon")
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Calendar8' unit='evolution-calendar-factory.service' requested by ':1.37' (uid=1000 pid=1753 comm="/usr/libexec/gnome-shell-calendar-server")
+Jan 11 19:37:03 vbox systemd[1518]: Starting evolution-calendar-factory.service - Evolution calendar service...
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.ScreenSaver'
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.Identity'
+Jan 11 19:37:03 vbox gsd-usb-protect[1874]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.UDisks2VolumeMonitor' unit='gvfs-udisks2-volume-monitor.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:03 vbox systemd[1518]: Starting gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor...
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+Jan 11 19:37:03 vbox systemd[1518]: Started evolution-calendar-factory.service - Evolution calendar service.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.AddressBook10' unit='evolution-addressbook-factory.service' requested by ':1.69' (uid=1000 pid=2060 comm="/usr/libexec/evolution-calendar-factory")
+Jan 11 19:37:03 vbox systemd[1518]: Starting evolution-addressbook-factory.service - Evolution address book service...
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+Jan 11 19:37:03 vbox systemd[1518]: Started gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor.
+Jan 11 19:37:03 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.AfcVolumeMonitor' unit='gvfs-afc-volume-monitor.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:03 vbox systemd[1518]: Starting gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor...
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+Jan 11 19:37:04 vbox systemd[1518]: Started gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor.
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GoaVolumeMonitor' unit='gvfs-goa-volume-monitor.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:04 vbox systemd[1518]: Starting gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor...
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+Jan 11 19:37:04 vbox systemd[1518]: Started gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor.
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.MTPVolumeMonitor' unit='gvfs-mtp-volume-monitor.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+Jan 11 19:37:04 vbox systemd[1518]: Started evolution-addressbook-factory.service - Evolution address book service.
+Jan 11 19:37:04 vbox systemd[1518]: Starting gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor...
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+Jan 11 19:37:04 vbox systemd[1518]: Started gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor.
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GPhoto2VolumeMonitor' unit='gvfs-gphoto2-volume-monitor.service' requested by ':1.31' (uid=1000 pid=1707 comm="/usr/bin/gnome-shell")
+Jan 11 19:37:04 vbox systemd[1518]: Starting gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor...
+Jan 11 19:37:04 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+Jan 11 19:37:04 vbox systemd[1518]: Started gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor.
+Jan 11 19:37:04 vbox gnome-shell[1707]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+Jan 11 19:37:04 vbox gnome-shell[2067]: Xwayland glamor: GBM Wayland interfaces not available
+Jan 11 19:37:04 vbox gnome-shell[2067]: Failed to initialize glamor, falling back to sw
+Jan 11 19:37:04 vbox gnome-shell[2067]: VMware: No 3D enabled (0, Success).
+Jan 11 19:37:05 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Color.service - GNOME color management service.
+Jan 11 19:37:05 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Color.target - GNOME color management target.
+Jan 11 19:37:05 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Power.service - GNOME power management service.
+Jan 11 19:37:05 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Power.target - GNOME power management target.
+Jan 11 19:37:05 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Desktop' unit='xdg-desktop-portal.service' requested by ':1.51' (uid=1000 pid=1885 comm="/usr/bin/gnome-software --gapplication-service")
+Jan 11 19:37:05 vbox systemd[1518]: Starting xdg-desktop-portal.service - Portal service...
+Jan 11 19:37:05 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Keyboard.service - GNOME keyboard configuration service.
+Jan 11 19:37:05 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Keyboard.target - GNOME keyboard configuration target.
+Jan 11 19:37:05 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Documents' unit='xdg-document-portal.service' requested by ':1.82' (uid=1000 pid=2160 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 19:37:05 vbox systemd[1518]: Starting xdg-document-portal.service - flatpak document portal service...
+Jan 11 19:37:05 vbox gsd-keyboard[1840]: g_variant_unref: assertion 'value != NULL' failed
+Jan 11 19:37:05 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+Jan 11 19:37:05 vbox systemd[1518]: Started xdg-document-portal.service - flatpak document portal service.
+Jan 11 19:37:05 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gnome' unit='xdg-desktop-portal-gnome.service' requested by ':1.82' (uid=1000 pid=2160 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 19:37:05 vbox systemd[1518]: Started org.gnome.SettingsDaemon.MediaKeys.service - GNOME keyboard shortcuts service.
+Jan 11 19:37:05 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.MediaKeys.target - GNOME keyboard shortcuts target.
+Jan 11 19:37:05 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.69' (uid=1000 pid=2060 comm="/usr/libexec/evolution-calendar-factory")
+Jan 11 19:37:05 vbox systemd[1518]: Starting gvfs-metadata.service - Virtual filesystem metadata service...
+Jan 11 19:37:06 vbox systemd[1518]: Started org.gnome.SettingsDaemon.Wacom.service - GNOME Wacom tablet support service.
+Jan 11 19:37:06 vbox systemd[1518]: Reached target org.gnome.SettingsDaemon.Wacom.target - GNOME Wacom tablet support target.
+Jan 11 19:37:06 vbox systemd[1518]: Reached target gnome-session.target - GNOME Session.
+Jan 11 19:37:06 vbox systemd[1518]: Reached target gnome-session-wayland@gnome.target - GNOME Wayland Session (session: gnome).
+Jan 11 19:37:06 vbox systemd[1518]: Reached target graphical-session.target - Current graphical user session.
+Jan 11 19:37:06 vbox systemd[1518]: Starting localsearch-3.service - Tracker file system data miner...
+Jan 11 19:37:06 vbox systemd[1518]: Starting xdg-desktop-portal-gnome.service - Portal service (GNOME implementation)...
+Jan 11 19:37:06 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+Jan 11 19:37:06 vbox systemd[1518]: Started gvfs-metadata.service - Virtual filesystem metadata service.
+Jan 11 19:37:07 vbox systemd[1518]: Reached target gnome-session-x11-services.target - GNOME session X11 services.
+Jan 11 19:37:07 vbox systemd[1518]: Starting org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service...
+Jan 11 19:37:07 vbox gnome-shell[2215]: The XKEYBOARD keymap compiler (xkbcomp) reports:
+Jan 11 19:37:07 vbox gnome-shell[2215]: > Warning:          Unsupported maximum keycode 708, clipping.
+Jan 11 19:37:07 vbox gnome-shell[2215]: >                   X11 cannot support keycodes above 255.
+Jan 11 19:37:07 vbox gnome-shell[2215]: > Warning:          Could not resolve keysym XF86KbdInputAssistPrevgrou
+Jan 11 19:37:07 vbox gnome-shell[2215]: > Warning:          Could not resolve keysym XF86KbdInputAssistNextgrou
+Jan 11 19:37:07 vbox gnome-shell[2215]: Errors from xkbcomp are not fatal to the X server
+Jan 11 19:37:07 vbox gsd-media-keys[1841]: Failed to grab accelerator for keybinding settings:playback-repeat
+Jan 11 19:37:07 vbox gsd-media-keys[1841]: Failed to grab accelerator for keybinding settings:hibernate
+Jan 11 19:37:07 vbox systemd[1518]: Started org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+Jan 11 19:37:07 vbox systemd[1518]: Reached target gnome-session-x11-services-ready.target - GNOME session X11 services.
+Jan 11 19:37:07 vbox gsd-xsettings[2211]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.312068 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.312074 main     Log opened 2026-01-11T18:37:08.310300000Z
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.312774 main     OS Product: Linux
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.312961 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313076 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313180 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313182 main     Process ID: 2239
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313183 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313464 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.313738 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.315343 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.324402 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.324651 main      Service: Shared Clipboard
+Jan 11 19:37:08 vbox vboxclient.desktop[2239]: 18:37:08.324887 main      Daemonizing service ...
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.330115 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.330119 main     Log opened 2026-01-11T18:37:08.330109000Z
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.330777 main     OS Product: Linux
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331137 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331160 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331168 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331169 main     Process ID: 2243
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331170 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331181 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331364 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.331846 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.347598 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.347817 main      Service: Seamless Mode Support
+Jan 11 19:37:08 vbox vboxclient.desktop[2243]: 18:37:08.348073 main      Daemonizing service ...
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.363731 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.363736 main     Log opened 2026-01-11T18:37:08.363723000Z
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364259 main     OS Product: Linux
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364351 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364426 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364572 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364574 main     Process ID: 2251
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364575 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364766 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.364946 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.365384 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.371687 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.371726 main      Service: Drag'n'Drop
+Jan 11 19:37:08 vbox vboxclient.desktop[2251]: 18:37:08.371855 main      Daemonizing service ...
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.382233 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.382237 main     Log opened 2026-01-11T18:37:08.382228000Z
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383296 main     OS Product: Linux
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383424 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383791 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383900 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383901 main     Process ID: 2256
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.383902 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.384164 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.384402 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.385233 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.406957 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.407253 main      Service: VirtualBox host version check
+Jan 11 19:37:08 vbox vboxclient.desktop[2256]: 18:37:08.407528 main      Daemonizing service ...
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.413612 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.413617 main     Log opened 2026-01-11T18:37:08.413602000Z
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414260 main     OS Product: Linux
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414288 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414341 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414355 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414356 main     Process ID: 2262
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414357 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414369 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.414524 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.419418 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.440716 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.440877 main      Service: VMSVGA display assistant
+Jan 11 19:37:08 vbox vboxclient.desktop[2262]: 18:37:08.441166 main      Daemonizing service ...
+Jan 11 19:37:08 vbox gnome-shell[1707]: GNOME Shell started at Sun Jan 11 2026 19:37:01 GMT+0100 (Central European Standard Time)
+Jan 11 19:37:10 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.88' (uid=1000 pid=2196 comm="/usr/libexec/xdg-desktop-portal-gnome")
+Jan 11 19:37:11 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+Jan 11 19:37:11 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Jan 11 19:37:11 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+Jan 11 19:37:11 vbox systemd[1518]: Started xdg-desktop-portal-gnome.service - Portal service (GNOME implementation).
+Jan 11 19:37:11 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gtk' unit='xdg-desktop-portal-gtk.service' requested by ':1.82' (uid=1000 pid=2160 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 19:37:11 vbox systemd[1518]: Starting xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation)...
+Jan 11 19:37:12 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+Jan 11 19:37:12 vbox systemd[1518]: Started xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation).
+Jan 11 19:37:12 vbox dbus-daemon[1548]: [session uid=1000 pid=1548 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+Jan 11 19:37:12 vbox systemd[1518]: Started xdg-desktop-portal.service - Portal service.
+Jan 11 19:37:13 vbox systemd[1518]: Started localsearch-3.service - Tracker file system data miner.
+Jan 11 19:37:46 vbox systemd[1518]: Started app-gnome-org.gnome.Tour-2459.scope - Application launched by gnome-shell.
+Jan 11 19:37:50 vbox gnome-shell[1707]: Invalid sequence for VSYNC frame info
+Jan 11 19:37:58 vbox gnome-software[1885]: Only 0 apps for curated list, hiding
+Jan 11 19:37:59 vbox gnome-software[1885]: Only 0 apps for recent list, hiding
+Jan 11 19:38:02 vbox gnome-software[1885]: failed to get featured apps: no apps to show
+Jan 11 19:38:40 vbox systemd[1518]: app-gnome-org.gnome.Tour-2459.scope: Consumed 3.576s CPU time, 108.4M memory peak.
+Jan 11 19:40:54 vbox gnome-shell[1707]: endSessionDialog: No XDG_SESSION_ID, fetched from logind: 2
+Jan 11 19:40:56 vbox gnome-session-binary[1667]: Entering running state
+Jan 11 19:40:57 vbox at-spi2-registr[1737]: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+Jan 11 19:40:57 vbox at-spi2-registr[1737]: Unable to register client with session manager
+Jan 11 19:41:02 vbox gnome-shell[1707]: endSessionDialog: No XDG_SESSION_ID, fetched from logind: 2
+Jan 11 19:41:03 vbox gnome-shell[1707]: Shutting down GNOME Shell
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session-wayland@gnome.target - GNOME Wayland Session (session: gnome).
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-daemon.service - Virtual filesystem service...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-metadata.service - Virtual filesystem metadata service...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping xdg-desktop-portal-gnome.service - Portal service (GNOME implementation)...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation)...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping xdg-desktop-portal.service - Portal service...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping xdg-document-portal.service - flatpak document portal service...
+Jan 11 19:41:04 vbox systemd[1518]: Stopping xdg-permission-store.service - sandboxed app permission store...
+Jan 11 19:41:04 vbox systemd[1518]: Stopped xdg-permission-store.service - sandboxed app permission store.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-metadata.service - Virtual filesystem metadata service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor.
+Jan 11 19:41:04 vbox localsearch-3[2194]: Owner of volume monitor org.gtk.vfs.AfcVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped xdg-desktop-portal.service - Portal service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped xdg-desktop-portal-gnome.service - Portal service (GNOME implementation).
+Jan 11 19:41:04 vbox localsearch-3[2194]: Owner of volume monitor org.gtk.vfs.MTPVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox systemd[1518]: Stopped xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation).
+Jan 11 19:41:04 vbox localsearch-3[2194]: Owner of volume monitor org.gtk.vfs.GPhoto2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox localsearch-3[2194]: Owner of volume monitor org.gtk.vfs.GoaVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox localsearch-3[2194]: Owner of volume monitor org.gtk.vfs.UDisks2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox systemd[1518]: Stopped xdg-document-portal.service - flatpak document portal service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped org.gnome.SettingsDaemon.Sharing.service - GNOME file sharing service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gnome-session-manager@gnome.service - GNOME Session Manager (session: gnome).
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gvfs-daemon.service - Virtual filesystem service.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target graphical-session.target - Current graphical user session.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session.target - GNOME Session.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session-wayland.target - GNOME Wayland Session.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session-x11-services-ready.target - GNOME session X11 services.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session-x11-services.target - GNOME session X11 services.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session@gnome.target - GNOME Session (session: gnome).
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.A11ySettings.target - GNOME accessibility target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Color.target - GNOME color management target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Datetime.target - GNOME date & time target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Housekeeping.target - GNOME maintenance of expirable data target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Keyboard.target - GNOME keyboard configuration target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.MediaKeys.target - GNOME keyboard shortcuts target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Power.target - GNOME power management target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.PrintNotifications.target - GNOME printer notifications target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Rfkill.target - GNOME RFKill support target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.ScreensaverProxy.target - GNOME FreeDesktop screensaver target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Sharing.target - GNOME file sharing target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Smartcard.target - GNOME smartcard target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Sound.target - GNOME sound sample caching target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.UsbProtection.target - GNOME USB protection target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.Wacom.target - GNOME Wacom tablet support target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.SettingsDaemon.XSettings.target - GNOME XSettings target.
+Jan 11 19:41:04 vbox systemd[1518]: Stopping org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME...
+Jan 11 19:41:04 vbox systemd[1518]: Stopped gnome-session-monitor.service - Monitor Session leader for GNOME Session.
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_powerProfiles_PowerProfilesToggle (0x559e5da92740), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a20 i   resource:///org/gnome/shell/ui/status/powerProfiles.js:100 (b8a2db31880 @ 40)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/powerProfiles.js:58 (b8a2db31740 @ 79)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_powerProfiles_PowerProfilesToggle (0x559e5da92740), has been already disposed — impossible to get any property from it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a20 i   resource:///org/gnome/shell/ui/status/powerProfiles.js:102 (b8a2db31880 @ 50)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/powerProfiles.js:58 (b8a2db31740 @ 79)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox systemd[1518]: org.freedesktop.IBus.session.GNOME.service: Killing process 2026 (pool-spawner) with signal SIGKILL.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME.
+Jan 11 19:41:04 vbox systemd[1518]: org.freedesktop.IBus.session.GNOME.service: Consumed 10.335s CPU time, 21.7M memory peak.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target gnome-session-initialized.target - GNOME Session is initialized.
+Jan 11 19:41:04 vbox systemd[1518]: Stopped target org.gnome.Shell.target - GNOME Shell.
+Jan 11 19:41:04 vbox systemd[1518]: Stopping org.gnome.Shell@wayland.service - GNOME Shell on Wayland...
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_system_PowerToggle (0x559e5d8fe8b0), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a08 i   resource:///org/gnome/shell/ui/status/system.js:72 (b8a2db38c40 @ 50)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/system.js:46 (b8a2db38b00 @ 12)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_system_PowerToggle (0x559e5d8fe8b0), has been already disposed — impossible to get any property from it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a08 i   resource:///org/gnome/shell/ui/status/system.js:73 (b8a2db38c40 @ 60)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/system.js:46 (b8a2db38b00 @ 12)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_brightness_BrightnessItem (0x559e5d9fe750), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a08 i   resource:///org/gnome/shell/ui/status/brightness.js:49 (b8a2db388d0 @ 89)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/brightness.js:26 (b8a2db387e0 @ 12)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Owner of volume monitor org.gtk.vfs.AfcVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox gnome-shell[1707]: Owner of volume monitor org.gtk.vfs.MTPVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox gnome-shell[1707]: Owner of volume monitor org.gtk.vfs.GPhoto2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox gnome-shell[1707]: Owner of volume monitor org.gtk.vfs.GoaVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox gnome-shell[1707]: Owner of volume monitor org.gtk.vfs.UDisks2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_status_backgroundApps_BackgroundAppsToggle (0x559e5dae5d60), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959ab8 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:197 (b8a2db47100 @ 163)
+                                        #1   559e59959a08 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:201 (b8a2db47150 @ 34)
+                                        #2   559e59959988 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:164 (b8a2db42f60 @ 12)
+                                        #3   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object St.BoxLayout (0x559e5db05ad0), has been already disposed — impossible to access it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959ab8 i   resource:///org/gnome/shell/ui/popupMenu.js:966 (136afe20d510 @ 22)
+                                        #1   7ffd4ce7b120 b   resource:///org/gnome/shell/ui/popupMenu.js:984 (136afe20d6a0 @ 23)
+                                        #2   559e59959a08 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:208 (b8a2db47150 @ 107)
+                                        #3   559e59959988 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:164 (b8a2db42f60 @ 12)
+                                        #4   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Object .Gjs_ui_popupMenu_PopupMenuItem (0x559e5db010f0), has been already disposed — impossible to set any property on it. This might be caused by the object having been destroyed from C code using something such as destroy(), dispose(), or remove() vfuncs.
+                                        == Stack trace for context 0x559e59864e60 ==
+                                        #0   559e59959a08 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:244 (b8a2db47150 @ 340)
+                                        #1   559e59959988 i   resource:///org/gnome/shell/ui/status/backgroundApps.js:164 (b8a2db42f60 @ 12)
+                                        #2   559e599598e8 i   resource:///org/gnome/shell/ui/main.js:273 (d935aac54c0 @ 119)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Connection to xwayland lost
+Jan 11 19:41:04 vbox gnome-shell[1707]: (../src/core/meta-context.c:596):meta_context_terminate: runtime check failed: (priv->state == META_CONTEXT_STATE_RUNNING)
+Jan 11 19:41:04 vbox gnome-shell[1707]: g_main_loop_is_running: assertion 'loop != NULL' failed
+Jan 11 19:41:04 vbox gnome-shell[1707]: (../src/core/meta-context.c:597):meta_context_terminate: runtime check failed: (g_main_loop_is_running (priv->main_loop))
+Jan 11 19:41:04 vbox gnome-shell[1707]: g_main_loop_quit: assertion 'loop != NULL' failed
+Jan 11 19:41:04 vbox gnome-shell[1707]: Error checking authorization for action id org.freedesktop.packagekit.trigger-offline-update: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.10 was not provided by any .service files
+Jan 11 19:41:04 vbox gnome-shell[1707]: Using public X11 display :0, (using :1 for managed services)
+Jan 11 19:41:04 vbox gnome-shell[1707]: Error checking authorization for action id org.freedesktop.bolt.enroll: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.10 was not provided by any .service files
+Jan 11 19:41:04 vbox gnome-shell[1707]: Error checking authorization for action id org.freedesktop.NetworkManager.network-control: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.10 was not provided by any .service files
+Jan 11 19:41:05 vbox evolution-alarm[1863]: Error reading events from display: Broken pipe
+Jan 11 19:41:05 vbox gnome-software[1885]: Lost connection to Wayland compositor.
+Jan 11 19:41:05 vbox systemd[1518]: app-gnome-org.gnome.Software-1885.scope: Consumed 57.765s CPU time, 288M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped org.gnome.Shell@wayland.service - GNOME Shell on Wayland.
+Jan 11 19:41:05 vbox systemd[1518]: org.gnome.Shell@wayland.service: Consumed 25.547s CPU time, 283M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target gnome-session-manager.target - GNOME Session Manager is ready.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target gnome-session-pre.target - Tasks to be run before GNOME Session starts.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target graphical-session-pre.target - Session services which should run early before the graphical session is brought up.
+Jan 11 19:41:05 vbox systemd[1518]: Reached target gnome-session-shutdown.target - Shutdown running GNOME Session.
+Jan 11 19:41:05 vbox systemd[1518]: Starting gnome-session-restart-dbus.service - Restart DBus after GNOME Session shutdown...
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target gnome-session-shutdown.target - Shutdown running GNOME Session.
+Jan 11 19:41:05 vbox systemd[1518]: Started gnome-session-restart-dbus.service - Restart DBus after GNOME Session shutdown.
+Jan 11 19:41:05 vbox systemd[1518]: Stopping dbus.service - D-Bus User Message Bus...
+Jan 11 19:41:05 vbox wireplumber[1552]: m-dbus-connection: <WpDBusConnection:0x5561e60e3fc0> DBus connection closed: Underlying GIOStream returned 0 bytes on an async read
+Jan 11 19:41:05 vbox systemd[1518]: Stopping filter-chain.service - PipeWire filter chain daemon...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping wireplumber.service - Multimedia Service Session Manager...
+Jan 11 19:41:05 vbox systemd[1518]: mpris-proxy.service: Main process exited, code=exited, status=1/FAILURE
+Jan 11 19:41:05 vbox systemd[1518]: mpris-proxy.service: Failed with result 'exit-code'.
+Jan 11 19:41:05 vbox evolution-calen[2060]: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+Jan 11 19:41:05 vbox systemd[1518]: Stopped filter-chain.service - PipeWire filter chain daemon.
+Jan 11 19:41:05 vbox wireplumber[1552]: m-dbus-connection: <WpDBusConnection:0x5561e60e3fc0> Trying to reconnect after core sync
+Jan 11 19:41:05 vbox wireplumber[1552]: wireplumber: stopped by signal: Terminated
+Jan 11 19:41:05 vbox systemd[1518]: Stopped dbus.service - D-Bus User Message Bus.
+Jan 11 19:41:05 vbox systemd[1518]: dbus.service: Consumed 3.575s CPU time, 95.6M memory peak.
+Jan 11 19:41:05 vbox wireplumber[1552]: wireplumber: disconnected from pipewire
+Jan 11 19:41:05 vbox systemd[1518]: Activating special unit exit.target...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping app-gnome-vboxclient-1858.scope - Application launched by gnome-session-binary...
+Jan 11 19:41:05 vbox systemd[1518]: Removed slice app-gnome\x2dsession\x2dmanager.slice - Slice /app/gnome-session-manager.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target default.target - Main User Target.
+Jan 11 19:41:05 vbox systemd[1518]: Stopping evolution-addressbook-factory.service - Evolution address book service...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping evolution-source-registry.service - Evolution source registry...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping gcr-ssh-agent.service - GCR ssh-agent wrapper...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping localsearch-3.service - Tracker file system data miner...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping pipewire-pulse.service - PipeWire PulseAudio...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping ssh-agent.service - OpenSSH Agent...
+Jan 11 19:41:05 vbox ssh-agent[1647]: exiting on signal 15
+Jan 11 19:41:05 vbox systemd[1518]: Stopped evolution-addressbook-factory.service - Evolution address book service.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped pipewire-pulse.service - PipeWire PulseAudio.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped wireplumber.service - Multimedia Service Session Manager.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped gcr-ssh-agent.service - GCR ssh-agent wrapper.
+Jan 11 19:41:05 vbox systemd[1518]: ssh-agent.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Jan 11 19:41:05 vbox systemd[1518]: ssh-agent.service: Failed with result 'exit-code'.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped ssh-agent.service - OpenSSH Agent.
+Jan 11 19:41:05 vbox systemd[1518]: Stopping pipewire.service - PipeWire Multimedia Service...
+Jan 11 19:41:05 vbox systemd[1518]: Stopped app-gnome-vboxclient-1858.scope - Application launched by gnome-session-binary.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped pipewire.service - PipeWire Multimedia Service.
+Jan 11 19:41:05 vbox systemd[1518]: Removed slice session.slice - User Core Session Slice.
+Jan 11 19:41:05 vbox systemd[1518]: session.slice: Consumed 42.755s CPU time, 427.1M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped evolution-source-registry.service - Evolution source registry.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped localsearch-3.service - Tracker file system data miner.
+Jan 11 19:41:05 vbox systemd[1518]: localsearch-3.service: Consumed 3.597s CPU time, 52.3M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Removed slice background.slice - User Background Tasks Slice.
+Jan 11 19:41:05 vbox systemd[1518]: background.slice: Consumed 3.597s CPU time, 52.4M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target basic.target - Basic System.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target paths.target - Paths.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target sockets.target - Sockets.
+Jan 11 19:41:05 vbox systemd[1518]: Stopped target timers.target - Timers.
+Jan 11 19:41:05 vbox systemd[1518]: Closed dbus.socket - D-Bus User Message Bus Socket.
+Jan 11 19:41:05 vbox systemd[1518]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+Jan 11 19:41:05 vbox systemd[1518]: Closed gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+Jan 11 19:41:05 vbox systemd[1518]: Closed gnome-keyring-daemon.socket - GNOME Keyring daemon.
+Jan 11 19:41:05 vbox systemd[1518]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Jan 11 19:41:05 vbox systemd[1518]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Jan 11 19:41:05 vbox systemd[1518]: Stopping gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Jan 11 19:41:05 vbox systemd[1518]: Stopping gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Jan 11 19:41:05 vbox systemd[1518]: Closed keyboxd.socket - GnuPG public key management service.
+Jan 11 19:41:05 vbox systemd[1518]: Closed pipewire-pulse.socket - PipeWire PulseAudio.
+Jan 11 19:41:05 vbox systemd[1518]: Closed pipewire.socket - PipeWire Multimedia System Sockets.
+Jan 11 19:41:05 vbox systemd[1518]: Closed pk-debconf-helper.socket - debconf communication socket.
+Jan 11 19:41:05 vbox systemd[1518]: Closed speech-dispatcher.socket - Speech Dispatcher Socket.
+Jan 11 19:41:05 vbox systemd[1518]: Stopping ssh-agent.socket - OpenSSH Agent socket...
+Jan 11 19:41:05 vbox systemd[1518]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Jan 11 19:41:05 vbox systemd[1518]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Jan 11 19:41:05 vbox systemd[1518]: Closed ssh-agent.socket - OpenSSH Agent socket.
+Jan 11 19:41:05 vbox systemd[1518]: Removed slice app.slice - User Application Slice.
+Jan 11 19:41:05 vbox systemd[1518]: app.slice: Consumed 1min 4.744s CPU time, 437.9M memory peak.
+Jan 11 19:41:05 vbox systemd[1518]: Reached target shutdown.target - Shutdown.
+Jan 11 19:41:05 vbox systemd[1518]: Finished systemd-exit.service - Exit the Session.
+Jan 11 19:41:05 vbox systemd[1518]: Reached target exit.target - Exit the Session.
+Jan 11 19:41:05 vbox (sd-pam)[1520]: pam_unix(systemd-user:session): session closed for user yobika
+-- Boot 4bf90bb44b7b4f5e990577170f558b77 --
+Jan 11 21:42:27 vbox systemd[1488]: Queued start job for default target default.target.
+Jan 11 21:42:27 vbox systemd[1488]: Created slice app.slice - User Application Slice.
+Jan 11 21:42:27 vbox systemd[1488]: Created slice session.slice - User Core Session Slice.
+Jan 11 21:42:27 vbox systemd[1488]: Reached target paths.target - Paths.
+Jan 11 21:42:27 vbox systemd[1488]: Reached target timers.target - Timers.
+Jan 11 21:42:27 vbox systemd[1488]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Jan 11 21:42:27 vbox systemd[1488]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+Jan 11 21:42:27 vbox systemd[1488]: Starting gcr-ssh-agent.socket - GCR ssh-agent wrapper...
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gnome-keyring-daemon.socket - GNOME Keyring daemon.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Jan 11 21:42:27 vbox systemd[1488]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Jan 11 21:42:27 vbox systemd[1488]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Jan 11 21:42:27 vbox systemd[1488]: Listening on keyboxd.socket - GnuPG public key management service.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on pipewire.socket - PipeWire Multimedia System Sockets.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on pk-debconf-helper.socket - debconf communication socket.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on speech-dispatcher.socket - Speech Dispatcher Socket.
+Jan 11 21:42:27 vbox systemd[1488]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Jan 11 21:42:27 vbox systemd[1488]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+Jan 11 21:42:27 vbox systemd[1488]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Jan 11 21:42:27 vbox systemd[1488]: Reached target sockets.target - Sockets.
+Jan 11 21:42:27 vbox systemd[1488]: Reached target basic.target - Basic System.
+Jan 11 21:42:27 vbox systemd[1488]: Starting dbus.service - D-Bus User Message Bus...
+Jan 11 21:42:27 vbox systemd[1488]: Started pipewire.service - PipeWire Multimedia Service.
+Jan 11 21:42:27 vbox systemd[1488]: Started filter-chain.service - PipeWire filter chain daemon.
+Jan 11 21:42:27 vbox systemd[1488]: Started wireplumber.service - Multimedia Service Session Manager.
+Jan 11 21:42:27 vbox systemd[1488]: Started pipewire-pulse.service - PipeWire PulseAudio.
+Jan 11 21:42:27 vbox systemd[1488]: Started gnome-keyring-daemon.service - GNOME Keyring daemon.
+Jan 11 21:42:27 vbox systemd[1488]: Started dbus.service - D-Bus User Message Bus.
+Jan 11 21:42:27 vbox systemd[1488]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Jan 11 21:42:27 vbox systemd[1488]: Reached target default.target - Main User Target.
+Jan 11 21:42:27 vbox systemd[1488]: Startup finished in 720ms.
+Jan 11 21:42:27 vbox gnome-keyring-daemon[1516]: GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 21:42:27 vbox wireplumber[1514]: wp-internal-comp-loader: Loading profile 'main'
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'Center' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.alsa: The decibel volume range for element 'LFE' (-4650 dB - -2400 dB) has negative maximum. Disabling the decibel range.
+Jan 11 21:42:28 vbox wireplumber[1514]: spa.bluez5: BlueZ system service is not available
+Jan 11 21:42:28 vbox wireplumber[1514]: [0:00:39.752895145] [1514]  INFO Camera camera_manager.cpp:327 libcamera v0.4.0
+Jan 11 21:42:28 vbox systemd[1488]: Created slice app-gnome\x2dsession\x2dmanager.slice - Slice /app/gnome-session-manager.
+Jan 11 21:42:28 vbox systemd[1488]: Created slice background.slice - User Background Tasks Slice.
+Jan 11 21:42:28 vbox systemd[1488]: Reached target gnome-session-wayland.target - GNOME Wayland Session.
+Jan 11 21:42:28 vbox systemd[1488]: Reached target org.gnome.Shell.target - GNOME Shell.
+Jan 11 21:42:28 vbox systemd[1488]: Started gcr-ssh-agent.service - GCR ssh-agent wrapper.
+Jan 11 21:42:28 vbox systemd[1488]: Starting gnome-session-monitor.service - Monitor Session leader for GNOME Session...
+Jan 11 21:42:28 vbox systemd[1488]: Started ssh-agent.service - OpenSSH Agent.
+Jan 11 21:42:28 vbox systemd[1488]: Starting user-session-migration.service - User Session Migration...
+Jan 11 21:42:28 vbox systemd[1488]: Starting xdg-desktop-portal-rewrite-launchers.service - Rewrite dynamic launcher portal entries...
+Jan 11 21:42:28 vbox systemd[1488]: Started gnome-session-monitor.service - Monitor Session leader for GNOME Session.
+Jan 11 21:42:28 vbox user-session-migration[1604]: Exited with an error
+Jan 11 21:42:28 vbox user-session-migration[1604]: stdout:
+Jan 11 21:42:28 vbox user-session-migration[1604]: stderr: rm: cannot remove '.config/autostart/ignore-lid-switch-tweak.desktop': No such file or directory
+Jan 11 21:42:28 vbox systemd[1488]: Finished user-session-migration.service - User Session Migration.
+Jan 11 21:42:28 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Daemon' unit='gvfs-daemon.service' requested by ':1.16' (uid=1000 pid=1605 comm="/usr/libexec/xdg-desktop-portal-rewrite-launchers")
+Jan 11 21:42:28 vbox systemd[1488]: Starting gvfs-daemon.service - Virtual filesystem service...
+Jan 11 21:42:28 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+Jan 11 21:42:28 vbox systemd[1488]: Started gvfs-daemon.service - Virtual filesystem service.
+Jan 11 21:42:28 vbox systemd[1488]: Finished xdg-desktop-portal-rewrite-launchers.service - Rewrite dynamic launcher portal entries.
+Jan 11 21:42:28 vbox systemd[1488]: Reached target graphical-session-pre.target - Session services which should run early before the graphical session is brought up.
+Jan 11 21:42:28 vbox systemd[1488]: Reached target gnome-session-pre.target - Tasks to be run before GNOME Session starts.
+Jan 11 21:42:28 vbox systemd[1488]: Starting gnome-session-manager@gnome.service - GNOME Session Manager (session: gnome)...
+Jan 11 21:42:28 vbox gnome-keyring-daemon[1516]: The Secret Service was already initialized
+Jan 11 21:42:28 vbox gnome-keyring-secrets.desktop[1652]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 21:42:28 vbox gnome-keyring-secrets.desktop[1652]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 21:42:28 vbox gnome-keyring-d[1516]: The Secret Service was already initialized
+Jan 11 21:42:28 vbox gnome-keyring-ssh.desktop[1649]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 21:42:28 vbox gnome-keyring-ssh.desktop[1649]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 21:42:28 vbox gnome-keyring-daemon[1516]: The PKCS#11 component was already initialized
+Jan 11 21:42:28 vbox gnome-keyring-d[1516]: The PKCS#11 component was already initialized
+Jan 11 21:42:28 vbox gnome-keyring-daemon[1649]: discover_other_daemon: 1
+Jan 11 21:42:28 vbox gnome-keyring-pkcs11.desktop[1653]: discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jan 11 21:42:28 vbox gnome-keyring-pkcs11.desktop[1653]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+Jan 11 21:42:28 vbox gnome-keyring-daemon[1652]: discover_other_daemon: 1
+Jan 11 21:42:28 vbox gnome-keyring-daemon[1653]: discover_other_daemon: 1
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dsecrets-1639.scope: Couldn't move process 1639 to requested cgroup '/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-gnome\x2dkeyring\x2dsecrets-1639.scope': No such process
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dsecrets-1639.scope: Failed to add PIDs to scope's control group: No such process
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dsecrets-1639.scope: Failed with result 'resources'.
+Jan 11 21:42:28 vbox systemd[1488]: Failed to start app-gnome-gnome\x2dkeyring\x2dsecrets-1639.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dssh-1640.scope: PID 1640 vanished before we could move it to target cgroup '/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-gnome\x2dkeyring\x2dssh-1640.scope', skipping: No such process
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dssh-1640.scope: No PIDs left to attach to the scope's control group, refusing.
+Jan 11 21:42:28 vbox systemd[1488]: app-gnome-gnome\x2dkeyring\x2dssh-1640.scope: Failed with result 'resources'.
+Jan 11 21:42:28 vbox systemd[1488]: Failed to start app-gnome-gnome\x2dkeyring\x2dssh-1640.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:28 vbox systemd[1488]: Started gnome-session-manager@gnome.service - GNOME Session Manager (session: gnome).
+Jan 11 21:42:28 vbox gnome-session[1623]: gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1648: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:28 vbox gnome-session[1623]: gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1657: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:28 vbox gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1648: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:28 vbox gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1657: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:28 vbox systemd[1488]: Started app-gnome-at\x2dspi\x2ddbus\x2dbus-1659.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:28 vbox systemd[1488]: Reached target gnome-session-manager.target - GNOME Session Manager is ready.
+Jan 11 21:42:28 vbox systemd[1488]: Starting org.gnome.Shell@wayland.service - GNOME Shell on Wayland...
+Jan 11 21:42:28 vbox systemd[1488]: org.gnome.Shell@x11.service - GNOME Shell on X11 was skipped because of an unmet condition check (ConditionEnvironment=XDG_SESSION_TYPE=x11).
+Jan 11 21:42:28 vbox gnome-shell[1671]: Running GNOME Shell (using mutter 48.7) as a Wayland display server
+Jan 11 21:42:28 vbox gnome-shell[1671]: Enabling experimental feature 'scale-monitor-framebuffer'
+Jan 11 21:42:28 vbox gnome-shell[1671]: Enabling experimental feature 'xwayland-native-scaling'
+Jan 11 21:42:29 vbox gnome-shell[1671]: Thread 'KMS thread' will be using high priority scheduling
+Jan 11 21:42:29 vbox gnome-shell[1671]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:29 vbox gnome-shell[1671]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:29 vbox gnome-shell[1671]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 21:42:29 vbox gnome-shell[1671]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:29 vbox gnome-shell[1671]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 21:42:29 vbox gnome-shell[1671]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:29 vbox gnome-shell[1671]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 21:42:29 vbox gnome-shell[1671]: Added device '/dev/dri/card0' (vmwgfx) using atomic mode setting.
+Jan 11 21:42:29 vbox gnome-shell[1671]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+Jan 11 21:42:29 vbox gnome-shell[1671]: Created gbm renderer for '/dev/dri/card0'
+Jan 11 21:42:29 vbox gnome-shell[1671]: Boot VGA GPU /dev/dri/card0 selected as primary
+Jan 11 21:42:29 vbox gnome-shell[1671]: Using public X11 display :0, (using :1 for managed services)
+Jan 11 21:42:29 vbox gnome-shell[1671]: Using Wayland display name 'wayland-0'
+Jan 11 21:42:29 vbox at-spi-dbus-bus.desktop[1670]: dbus-daemon[1670]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:29 vbox at-spi-dbus-bus.desktop[1670]: dbus-daemon[1670]: Successfully activated service 'org.a11y.atspi.Registry'
+Jan 11 21:42:29 vbox at-spi-dbus-bus.desktop[1691]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+Jan 11 21:42:30 vbox gnome-shell[1671]: Unset XDG_SESSION_ID, getCurrentSessionProxy() called outside a user session. Asking logind directly.
+Jan 11 21:42:30 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:30 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:30 vbox systemd[1488]: Starting xdg-permission-store.service - sandboxed app permission store...
+Jan 11 21:42:30 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:30 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+Jan 11 21:42:30 vbox systemd[1488]: Started xdg-permission-store.service - sandboxed app permission store.
+Jan 11 21:42:30 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.36' (uid=1000 pid=1706 comm="/usr/libexec/gnome-shell-calendar-server")
+Jan 11 21:42:30 vbox systemd[1488]: Starting evolution-source-registry.service - Evolution source registry...
+Jan 11 21:42:31 vbox gnome-shell[1671]: Registering session with GDM
+Jan 11 21:42:31 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:31 vbox systemd[1488]: Started org.gnome.Shell@wayland.service - GNOME Shell on Wayland.
+Jan 11 21:42:31 vbox systemd[1488]: Reached target gnome-session-initialized.target - GNOME Session is initialized.
+Jan 11 21:42:31 vbox systemd[1488]: gnome-session-x11-services.target - GNOME session X11 services is inactive.
+Jan 11 21:42:31 vbox systemd[1488]: Dependency failed for org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+Jan 11 21:42:31 vbox systemd[1488]: org.gnome.SettingsDaemon.XSettings.service: Job org.gnome.SettingsDaemon.XSettings.service/start failed with result 'dependency'.
+Jan 11 21:42:31 vbox systemd[1488]: gnome-session-x11-services-ready.target: Job gnome-session-x11-services-ready.target/verify-active failed with result 'dependency'.
+Jan 11 21:42:31 vbox systemd[1488]: Reached target gnome-session@gnome.target - GNOME Session (session: gnome).
+Jan 11 21:42:31 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.XSettings.target - GNOME XSettings target.
+Jan 11 21:42:31 vbox systemd[1488]: Starting gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.A11ySettings.service - GNOME accessibility service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Color.service - GNOME color management service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Datetime.service - GNOME date & time service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Housekeeping.service - GNOME maintenance of expirable data service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Keyboard.service - GNOME keyboard configuration service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.MediaKeys.service - GNOME keyboard shortcuts service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Power.service - GNOME power management service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.PrintNotifications.service - GNOME printer notifications service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Rfkill.service - GNOME RFKill support service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.ScreensaverProxy.service - GNOME FreeDesktop screensaver service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Sharing.service - GNOME file sharing service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Smartcard.service - GNOME smartcard service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Sound.service - GNOME sound sample caching service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.UsbProtection.service - GNOME USB protection service...
+Jan 11 21:42:31 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.Wacom.service - GNOME Wacom tablet support service...
+Jan 11 21:42:31 vbox gnome-shell[1671]: Will monitor session 2
+Jan 11 21:42:31 vbox gnome-session-binary[1623]: Entering running state
+Jan 11 21:42:31 vbox gnome-session[1623]: gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1794: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:31 vbox gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1794: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:31 vbox at-spi2-registr[1691]: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+Jan 11 21:42:31 vbox at-spi2-registr[1691]: Unable to register client with session manager
+Jan 11 21:42:31 vbox systemd[1488]: Finished gnome-session-signal-init.service - Signal initialization done to GNOME Session Manager.
+Jan 11 21:42:31 vbox gnome-session[1623]: gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1815: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:31 vbox gnome-session-binary[1623]: GnomeDesktop-WARNING: Could not create transient scope for PID 1815: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+Jan 11 21:42:31 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Housekeeping.service - GNOME maintenance of expirable data service.
+Jan 11 21:42:31 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Datetime.service - GNOME date & time service.
+Jan 11 21:42:31 vbox systemd[1488]: Started app-gnome-im\x2dlaunch-1818.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:31 vbox systemd[1488]: Started app-gnome-org.gnome.Evolution\x2dalarm\x2dnotify-1800.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:31 vbox systemd[1488]: Started app-gnome-org.gnome.SettingsDaemon.DiskUtilityNotify-1809.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:31 vbox systemd[1488]: Started app-gnome-org.gnome.Software-1822.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:31 vbox systemd[1488]: Started app-gnome-vboxclient-1797.scope - Application launched by gnome-session-binary.
+Jan 11 21:42:31 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Datetime.target - GNOME date & time target.
+Jan 11 21:42:31 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Housekeeping.target - GNOME maintenance of expirable data target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.ScreensaverProxy.service - GNOME FreeDesktop screensaver service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.ScreensaverProxy.target - GNOME FreeDesktop screensaver target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Rfkill.service - GNOME RFKill support service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Rfkill.target - GNOME RFKill support target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.A11ySettings.service - GNOME accessibility service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.A11ySettings.target - GNOME accessibility target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Smartcard.service - GNOME smartcard service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Smartcard.target - GNOME smartcard target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Sharing.service - GNOME file sharing service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Sharing.target - GNOME file sharing target.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.UsbProtection.service - GNOME USB protection service.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Sound.service - GNOME sound sample caching service.
+Jan 11 21:42:32 vbox systemd[1488]: Started org.gnome.SettingsDaemon.PrintNotifications.service - GNOME printer notifications service.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.PrintNotifications.target - GNOME printer notifications target.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Sound.target - GNOME sound sample caching target.
+Jan 11 21:42:32 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.UsbProtection.target - GNOME USB protection target.
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.ScreenSaver' requested by ':1.47' (uid=1000 pid=1787 comm="/usr/libexec/gsd-usb-protection")
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.57' (uid=1000 pid=1759 comm="/usr/bin/ibus-daemon --panel disable")
+Jan 11 21:42:32 vbox systemd[1488]: Started org.freedesktop.IBus.session.GNOME.service - IBus Daemon for GNOME.
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.37' (uid=1000 pid=1719 comm="/usr/libexec/evolution-source-registry")
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+Jan 11 21:42:32 vbox systemd[1488]: Started evolution-source-registry.service - Evolution source registry.
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Calendar8' unit='evolution-calendar-factory.service' requested by ':1.36' (uid=1000 pid=1706 comm="/usr/libexec/gnome-shell-calendar-server")
+Jan 11 21:42:32 vbox systemd[1488]: Starting evolution-calendar-factory.service - Evolution calendar service...
+Jan 11 21:42:32 vbox goa-daemon[1970]: goa-daemon version 3.54.5 starting
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.ScreenSaver'
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.64' (uid=1000 pid=1970 comm="/usr/libexec/goa-daemon")
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+Jan 11 21:42:32 vbox gnome-shell[1671]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+Jan 11 21:42:32 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Identity'
+Jan 11 21:42:33 vbox gsd-usb-protect[1787]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.UDisks2VolumeMonitor' unit='gvfs-udisks2-volume-monitor.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+Jan 11 21:42:33 vbox systemd[1488]: Started evolution-calendar-factory.service - Evolution calendar service.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.AddressBook10' unit='evolution-addressbook-factory.service' requested by ':1.65' (uid=1000 pid=1990 comm="/usr/libexec/evolution-calendar-factory")
+Jan 11 21:42:33 vbox systemd[1488]: Starting evolution-addressbook-factory.service - Evolution address book service...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.65' (uid=1000 pid=1990 comm="/usr/libexec/evolution-calendar-factory")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-metadata.service - Virtual filesystem metadata service...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.AfcVolumeMonitor' unit='gvfs-afc-volume-monitor.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-metadata.service - Virtual filesystem metadata service.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GoaVolumeMonitor' unit='gvfs-goa-volume-monitor.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+Jan 11 21:42:33 vbox systemd[1488]: Started evolution-addressbook-factory.service - Evolution address book service.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.MTPVolumeMonitor' unit='gvfs-mtp-volume-monitor.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor.
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GPhoto2VolumeMonitor' unit='gvfs-gphoto2-volume-monitor.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:33 vbox systemd[1488]: Starting gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor...
+Jan 11 21:42:33 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+Jan 11 21:42:33 vbox systemd[1488]: Started gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor.
+Jan 11 21:42:33 vbox gnome-shell[1997]: Xwayland glamor: GBM Wayland interfaces not available
+Jan 11 21:42:33 vbox gnome-shell[1997]: Failed to initialize glamor, falling back to sw
+Jan 11 21:42:34 vbox gnome-shell[1997]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:34 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Power.service - GNOME power management service.
+Jan 11 21:42:34 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Power.target - GNOME power management target.
+Jan 11 21:42:34 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Desktop' unit='xdg-desktop-portal.service' requested by ':1.49' (uid=1000 pid=1822 comm="/usr/bin/gnome-software --gapplication-service")
+Jan 11 21:42:34 vbox systemd[1488]: Starting xdg-desktop-portal.service - Portal service...
+Jan 11 21:42:34 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Keyboard.service - GNOME keyboard configuration service.
+Jan 11 21:42:34 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Keyboard.target - GNOME keyboard configuration target.
+Jan 11 21:42:34 vbox gsd-keyboard[1770]: g_variant_unref: assertion 'value != NULL' failed
+Jan 11 21:42:34 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Documents' unit='xdg-document-portal.service' requested by ':1.80' (uid=1000 pid=2101 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 21:42:34 vbox systemd[1488]: Starting xdg-document-portal.service - flatpak document portal service...
+Jan 11 21:42:34 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+Jan 11 21:42:34 vbox systemd[1488]: Started xdg-document-portal.service - flatpak document portal service.
+Jan 11 21:42:34 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gnome' unit='xdg-desktop-portal-gnome.service' requested by ':1.80' (uid=1000 pid=2101 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 21:42:35 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Color.service - GNOME color management service.
+Jan 11 21:42:35 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Color.target - GNOME color management target.
+Jan 11 21:42:35 vbox systemd[1488]: Started org.gnome.SettingsDaemon.MediaKeys.service - GNOME keyboard shortcuts service.
+Jan 11 21:42:35 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.MediaKeys.target - GNOME keyboard shortcuts target.
+Jan 11 21:42:35 vbox systemd[1488]: Started org.gnome.SettingsDaemon.Wacom.service - GNOME Wacom tablet support service.
+Jan 11 21:42:35 vbox systemd[1488]: Reached target org.gnome.SettingsDaemon.Wacom.target - GNOME Wacom tablet support target.
+Jan 11 21:42:35 vbox systemd[1488]: Reached target gnome-session.target - GNOME Session.
+Jan 11 21:42:35 vbox systemd[1488]: Reached target gnome-session-wayland@gnome.target - GNOME Wayland Session (session: gnome).
+Jan 11 21:42:35 vbox systemd[1488]: Reached target graphical-session.target - Current graphical user session.
+Jan 11 21:42:35 vbox systemd[1488]: Starting localsearch-3.service - Tracker file system data miner...
+Jan 11 21:42:35 vbox systemd[1488]: Starting xdg-desktop-portal-gnome.service - Portal service (GNOME implementation)...
+Jan 11 21:42:35 vbox systemd[1488]: Reached target gnome-session-x11-services.target - GNOME session X11 services.
+Jan 11 21:42:35 vbox systemd[1488]: Starting org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service...
+Jan 11 21:42:35 vbox gsd-media-keys[1775]: Failed to grab accelerator for keybinding settings:hibernate
+Jan 11 21:42:35 vbox gsd-media-keys[1775]: Failed to grab accelerator for keybinding settings:playback-repeat
+Jan 11 21:42:35 vbox gnome-shell[2144]: The XKEYBOARD keymap compiler (xkbcomp) reports:
+Jan 11 21:42:35 vbox gnome-shell[2144]: > Warning:          Unsupported maximum keycode 708, clipping.
+Jan 11 21:42:35 vbox gnome-shell[2144]: >                   X11 cannot support keycodes above 255.
+Jan 11 21:42:35 vbox gnome-shell[2144]: > Warning:          Could not resolve keysym XF86KbdInputAssistPrevgrou
+Jan 11 21:42:35 vbox gnome-shell[2144]: > Warning:          Could not resolve keysym XF86KbdInputAssistNextgrou
+Jan 11 21:42:35 vbox gnome-shell[2144]: Errors from xkbcomp are not fatal to the X server
+Jan 11 21:42:36 vbox systemd[1488]: Started org.gnome.SettingsDaemon.XSettings.service - GNOME XSettings service.
+Jan 11 21:42:36 vbox systemd[1488]: Reached target gnome-session-x11-services-ready.target - GNOME session X11 services.
+Jan 11 21:42:36 vbox gsd-xsettings[2141]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964608 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964614 main     Log opened 2026-01-11T20:42:36.963469000Z
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964668 main     OS Product: Linux
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964680 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964687 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964694 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964694 main     Process ID: 2168
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964695 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.964706 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.965027 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.965550 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.980263 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.980319 main      Service: Shared Clipboard
+Jan 11 21:42:36 vbox vboxclient.desktop[2168]: 20:42:36.980449 main      Daemonizing service ...
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992299 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992304 main     Log opened 2026-01-11T20:42:36.992291000Z
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992343 main     OS Product: Linux
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992379 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992387 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992394 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992395 main     Process ID: 2173
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992396 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992406 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.992559 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:36 vbox vboxclient.desktop[2173]: 20:42:36.993022 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2173]: 20:42:37.031084 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 21:42:37 vbox vboxclient.desktop[2173]: 20:42:37.032578 main      Service: Seamless Mode Support
+Jan 11 21:42:37 vbox vboxclient.desktop[2173]: 20:42:37.032734 main      Daemonizing service ...
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054341 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054345 main     Log opened 2026-01-11T20:42:37.054333000Z
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054380 main     OS Product: Linux
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054390 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054397 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054404 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054405 main     Process ID: 2181
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054406 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054416 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.054563 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.055089 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.078536 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.078576 main      Service: Drag'n'Drop
+Jan 11 21:42:37 vbox vboxclient.desktop[2181]: 20:42:37.078706 main      Daemonizing service ...
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087192 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087197 main     Log opened 2026-01-11T20:42:37.087181000Z
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087244 main     OS Product: Linux
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087254 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087261 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087268 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087269 main     Process ID: 2191
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087270 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087279 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087426 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.087956 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.095045 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.095081 main      Service: VirtualBox host version check
+Jan 11 21:42:37 vbox vboxclient.desktop[2191]: 20:42:37.095220 main      Daemonizing service ...
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103034 main     VBoxClient 7.1.6 r167084 (verbosity: 0) linux.amd64 (Jan 21 2025 13:48:23) release log
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103037 main     Log opened 2026-01-11T20:42:37.103025000Z
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103567 main     OS Product: Linux
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103733 main     OS Release: 6.12.63+deb13-amd64
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103862 main     OS Version: #1 SMP PREEMPT_DYNAMIC Debian 6.12.63-1 (2025-12-30)
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103953 main     Executable: /opt/VBoxGuestAdditions-7.1.6/bin/VBoxClient
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103954 main     Process ID: 2196
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103955 main     Package type: LINUX_64BITS_GENERIC
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.103969 main      VBoxClient 7.1.6 r167084 started. Verbose level = 0
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.104091 main      rtldrNativeLoad: dlopen('libwayland-client.so', RTLD_NOW | RTLD_LOCAL) failed: libwayland-client.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.104449 main      rtldrNativeLoad: dlopen('libX11.so', RTLD_NOW | RTLD_LOCAL) failed: libX11.so: cannot open shared object file: No such file or directory
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.110418 main      Session type is: VBGHDISPLAYSERVERTYPE_XWAYLAND
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.110687 main      Service: VMSVGA display assistant
+Jan 11 21:42:37 vbox vboxclient.desktop[2196]: 20:42:37.110968 main      Daemonizing service ...
+Jan 11 21:42:37 vbox gnome-shell[1671]: GNOME Shell started at Sun Jan 11 2026 21:42:31 GMT+0100 (Central European Standard Time)
+Jan 11 21:42:37 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.85' (uid=1000 pid=2135 comm="/usr/libexec/xdg-desktop-portal-gnome")
+Jan 11 21:42:37 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Jan 11 21:42:38 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+Jan 11 21:42:38 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+Jan 11 21:42:38 vbox systemd[1488]: Started xdg-desktop-portal-gnome.service - Portal service (GNOME implementation).
+Jan 11 21:42:38 vbox systemd[1488]: Started localsearch-3.service - Tracker file system data miner.
+Jan 11 21:42:38 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gtk' unit='xdg-desktop-portal-gtk.service' requested by ':1.80' (uid=1000 pid=2101 comm="/usr/libexec/xdg-desktop-portal")
+Jan 11 21:42:38 vbox systemd[1488]: Starting xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation)...
+Jan 11 21:42:38 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+Jan 11 21:42:38 vbox systemd[1488]: Started xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation).
+Jan 11 21:42:39 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+Jan 11 21:42:39 vbox systemd[1488]: Started xdg-desktop-portal.service - Portal service.
+Jan 11 21:42:46 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Settings.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Contacts.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Nautilus' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Calculator.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Calendar' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Characters' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.clocks' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.seahorse.Application' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Settings.SearchProvider'
+Jan 11 21:42:47 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Calculator.SearchProvider'
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.seahorse.Application'
+Jan 11 21:42:47 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.clocks'
+Jan 11 21:42:48 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 21:42:48 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Contacts.SearchProvider'
+Jan 11 21:42:48 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 21:42:49 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 21:42:49 vbox nautilus[2324]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jan 11 21:42:49 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Nautilus'
+Jan 11 21:42:50 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Characters'
+Jan 11 21:42:51 vbox systemd[1488]: Started app-gnome-org.gnome.Terminal-2406.scope - Application launched by gnome-shell.
+Jan 11 21:42:52 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gnome.Terminal' unit='gnome-terminal-server.service' requested by ':1.107' (uid=1000 pid=2406 comm="/usr/bin/gnome-terminal")
+Jan 11 21:42:52 vbox systemd[1488]: Created slice app-org.gnome.Terminal.slice - Slice /app/org.gnome.Terminal.
+Jan 11 21:42:52 vbox systemd[1488]: Starting gnome-terminal-server.service - GNOME Terminal Server...
+Jan 11 21:42:52 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Calendar'
+Jan 11 21:42:54 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='ca.desrt.dconf' unit='dconf.service' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 21:42:54 vbox systemd[1488]: Starting dconf.service - User preferences database...
+Jan 11 21:42:54 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+Jan 11 21:42:54 vbox systemd[1488]: Started dconf.service - User preferences database.
+Jan 11 21:42:54 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Terminal'
+Jan 11 21:42:54 vbox systemd[1488]: Started gnome-terminal-server.service - GNOME Terminal Server.
+Jan 11 21:42:54 vbox gnome-character[2331]: JS LOG: Characters Application started
+Jan 11 21:42:55 vbox systemd[1488]: Started vte-spawn-e6799222-401f-4660-a43e-960dd97b8db0.scope - VTE child process 2451 launched by org.gnome.Terminal process 2420.
+Jan 11 21:42:55 vbox gnome-calendar[2328]: Running Calendar as a service
+Jan 11 21:42:55 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.103' (uid=1000 pid=2324 comm="/usr/bin/nautilus --gapplication-service")
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:57 vbox gnome-software[1822]: Only 0 apps for recent list, hiding
+Jan 11 21:42:57 vbox gnome-software[1822]: Only 0 apps for curated list, hiding
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: libEGL warning: DRI2: failed to create screen
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: VMware: No 3D enabled (0, Success).
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 21:42:57 vbox org.gnome.NautilusPreviewer[2465]: libEGL warning: DRI2: failed to create screen
+Jan 11 21:42:57 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jan 11 21:43:05 vbox gnome-character[2331]: JS LOG: Characters Application exiting
+Jan 11 21:51:11 vbox gnome-shell[1671]: Invalid sequence for VSYNC frame info
+Jan 11 21:59:18 vbox firefox-esr.desktop[2727]: [GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+Jan 11 22:01:03 vbox systemd[1488]: vte-spawn-e6799222-401f-4660-a43e-960dd97b8db0.scope: Consumed 6.157s CPU time, 108.8M memory peak.
+Jan 11 22:01:03 vbox systemd[1488]: gnome-terminal-server.service: Consumed 25.543s CPU time, 552.2M memory peak.
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Settings.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Contacts.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Nautilus' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Calculator.SearchProvider' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.Characters' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.clocks' requested by ':1.30' (uid=1000 pid=1671 comm="/usr/bin/gnome-shell")
+Jan 11 22:01:10 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Settings.SearchProvider'
+Jan 11 22:01:10 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Calculator.SearchProvider'
+Jan 11 22:01:11 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.clocks'
+Jan 11 22:01:11 vbox gnome-shell[1671]: Received error from D-Bus search provider org.gnome.Terminal.desktop: Gio.IOErrorEnum: Cannot invoke method; proxy is for the well-known name org.gnome.Terminal without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Jan 11 22:01:11 vbox gnome-shell[1671]: libinput error: event7  - VirtualBox mouse integration: client bug: event processing lagging behind by 34ms, your system is too slow
+Jan 11 22:01:11 vbox nautilus[4145]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jan 11 22:01:11 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Nautilus'
+Jan 11 22:01:11 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Contacts.SearchProvider'
+Jan 11 22:01:11 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Characters'
+Jan 11 22:01:13 vbox gnome-character[4149]: JS LOG: Characters Application started
+Jan 11 22:01:14 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.129' (uid=1000 pid=4145 comm="/usr/bin/nautilus --gapplication-service")
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: VMware: No 3D enabled (0, Success).
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: libEGL warning: DRI2: failed to create screen
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: VMware: No 3D enabled (0, Success).
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: libEGL warning: egl: failed to create dri2 screen
+Jan 11 22:01:16 vbox org.gnome.NautilusPreviewer[4240]: libEGL warning: DRI2: failed to create screen
+Jan 11 22:01:16 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jan 11 22:01:16 vbox systemd[1488]: Started app-gnome-org.gnome.Terminal-4303.scope - Application launched by gnome-shell.
+Jan 11 22:01:17 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Activating via systemd: service name='org.gnome.Terminal' unit='gnome-terminal-server.service' requested by ':1.132' (uid=1000 pid=4303 comm="/usr/bin/gnome-terminal")
+Jan 11 22:01:17 vbox systemd[1488]: Starting gnome-terminal-server.service - GNOME Terminal Server...
+Jan 11 22:01:17 vbox dbus-daemon[1510]: [session uid=1000 pid=1510 pidfd=5] Successfully activated service 'org.gnome.Terminal'
+Jan 11 22:01:17 vbox systemd[1488]: Started gnome-terminal-server.service - GNOME Terminal Server.
+Jan 11 22:01:18 vbox systemd[1488]: Started vte-spawn-98b72150-71fe-46ce-9207-956718c9a340.scope - VTE child process 4336 launched by org.gnome.Terminal process 4317.
+Jan 11 22:01:26 vbox gnome-character[4149]: JS LOG: Characters Application exiting
+Jan 11 22:15:18 vbox localsearch-3[2134]: Running on LOW Battery, pausing

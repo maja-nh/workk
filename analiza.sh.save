@@ -1,0 +1,5 @@
+#!/bin/bash
+# Prosty skrypt analityczny
+# 1.Tworzy katalog na wyniki
+# 2. Zapisuje w nim log z
+
